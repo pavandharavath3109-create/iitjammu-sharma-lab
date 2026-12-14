@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1B3D"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#002147"/>
+    </linearGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Circular Base with Academic Border -->
+  <circle cx="200" cy="200" r="195" fill="url(#avatarBg)"/>
+  <circle cx="200" cy="200" r="190" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="6,4" opacity="0.6"/>
+
+  <!-- Academic Circuit Pattern in Background -->
+  <g stroke="#38bdf8" stroke-width="1.2" opacity="0.25" fill="none">
+    <path d="M 50 100 L 120 100 L 150 130 L 150 180"/>
+    <circle cx="50" cy="100" r="3" fill="#38bdf8"/>
+    <circle cx="150" cy="180" r="3" fill="#38bdf8"/>
+
+    <path d="M 350 100 L 280 100 L 250 130 L 250 180"/>
+    <circle cx="350" cy="100" r="3" fill="#38bdf8"/>
+    <circle cx="250" cy="180" r="3" fill="#38bdf8"/>
+
+    <circle cx="200" cy="200" r="150" stroke="#7dd3fc" stroke-width="1" stroke-dasharray="8,8"/>
+  </g>
+
+  <!-- Professor Silhouette & Professional Attire -->
+  <!-- Suit Shoulders -->
+  <path d="M 70 380 Q 200 310 330 380 L 345 400 L 55 400 Z" fill="url(#suitGrad)"/>
+  
+  <!-- Lapel Left and Right -->
+  <polygon points="120,380 165,300 200,350" fill="#334155"/>
+  <polygon points="280,380 235,300 200,350" fill="#334155"/>
+  
+  <!-- White Dress Shirt & Collar -->
+  <polygon points="175,250 200,340 225,250" fill="url(#shirtGrad)"/>
+  <!-- Dark Blue Silk Tie -->
+  <polygon points="194,270 206,270 210,345 200,360 190,345" fill="#0369a1"/>
+  <!-- Tie Clip -->
+  <line x1="192" y1="310" x2="208" y2="310" stroke="#fbbf24" stroke-width="2"/>
+
+  <!-- Neck -->
+  <rect x="175" y="210" width="50" height="50" rx="4" fill="#fcd34d" opacity="0.9"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="165" rx="58" ry="70" fill="#fcd34d" opacity="0.9"/>
+
+  <!-- Professional Hair Cut -->
+  <path d="M 142 160 Q 140 100 200 95 Q 260 100 258 160 Q 250 120 200 115 Q 150 120 142 160 Z" fill="#1e293b"/>
+  <!-- Sideburns -->
+  <rect x="142" y="150" width="8" height="30" fill="#1e293b" rx="2"/>
+  <rect x="250" y="150" width="8" height="30" fill="#1e293b" rx="2"/>
+
+  <!-- Glasses (Academic & Scholarly) -->
+  <g stroke="#0f172a" stroke-width="3" fill="#ffffff" fill-opacity="0.25">
+    <rect x="156" y="145" width="36" height="24" rx="6"/>
+    <rect x="208" y="145" width="36" height="24" rx="6"/>
+    <line x1="192" y1="155" x2="208" y2="155" stroke="#0f172a" stroke-width="3"/>
+    <line x1="145" y1="152" x2="156" y2="155" stroke="#0f172a" stroke-width="2.5"/>
+    <line x1="244" y1="155" x2="255" y2="152" stroke="#0f172a" stroke-width="2.5"/>
+  </g>
+
+  <!-- Friendly Smile & Neat Grooming -->
+  <path d="M 185 205 Q 200 215 215 205" fill="none" stroke="#78350f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Moustache / Stubble subtle touch -->
+  <path d="M 183 197 Q 200 194 217 197" fill="none" stroke="#334155" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Laurel Wreath Badge at base -->
+  <g transform="translate(140, 345)">
+    <rect x="0" y="0" width="120" height="24" rx="12" fill="#002147" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="60" y="16" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" font-weight="700" fill="#ffffff" letter-spacing="0.5">
+      IIT JAMMU &#8226; PI
+    </text>
+  </g>
+</svg>

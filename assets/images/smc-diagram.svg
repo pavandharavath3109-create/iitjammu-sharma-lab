@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="smcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#021024"/>
+    </linearGradient>
+    <linearGradient id="bandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="trajGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <marker id="smcArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="450" rx="8" fill="url(#smcBg)"/>
+
+  <!-- Grid overlay -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.7">
+    <line x1="100" y1="50" x2="100" y2="400"/>
+    <line x1="200" y1="50" x2="200" y2="400"/>
+    <line x1="300" y1="50" x2="300" y2="400"/>
+    <line x1="400" y1="50" x2="400" y2="400"/>
+    <line x1="500" y1="50" x2="500" y2="400"/>
+    <line x1="600" y1="50" x2="600" y2="400"/>
+    <line x1="700" y1="50" x2="700" y2="400"/>
+    <line x1="50" y1="120" x2="750" y2="120"/>
+    <line x1="50" y1="225" x2="750" y2="225"/>
+    <line x1="50" y1="330" x2="750" y2="330"/>
+  </g>
+
+  <!-- Title Badge -->
+  <rect x="180" y="16" width="440" height="32" rx="16" fill="#0369a1"/>
+  <text x="400" y="37" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="1">
+    DISCRETE-TIME HIGHER-ORDER SLIDING MODE CONTROL
+  </text>
+
+  <!-- Coordinate Axes: State Phase Plane (x₁, x₂) -->
+  <!-- Horizontal Axis x₁ -->
+  <line x1="70" y1="225" x2="730" y2="225" stroke="#94a3b8" stroke-width="2"/>
+  <text x="735" y="230" font-family="'Inter', sans-serif" font-size="14" font-weight="700" fill="#cbd5e1">x₁ (State)</text>
+
+  <!-- Vertical Axis x₂ = ẋ₁ -->
+  <line x1="400" y1="410" x2="400" y2="60" stroke="#94a3b8" stroke-width="2"/>
+  <text x="410" y="70" font-family="'Inter', sans-serif" font-size="14" font-weight="700" fill="#cbd5e1">x₂ = ẋ₁ (Velocity)</text>
+
+  <!-- Quasi-Sliding Mode Band (Boundary Layer around s = c₁x₁ + x₂ = 0) -->
+  <!-- Band polygon: Slope = -0.7 -->
+  <polygon points="120,410 160,410 680,60 640,60" fill="url(#bandGrad)"/>
+  
+  <!-- Boundary Layer dashed limits s = +Δ and s = -Δ -->
+  <line x1="120" y1="410" x2="640" y2="60" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="5,4" opacity="0.7"/>
+  <line x1="160" y1="410" x2="680" y2="60" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="5,4" opacity="0.7"/>
+  
+  <!-- Central Sliding Surface s(x) = 0 -->
+  <line x1="140" y1="410" x2="660" y2="60" stroke="#0ea5e9" stroke-width="3"/>
+  <text x="635" y="105" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#38bdf8">
+    Sliding Manifold s(x) = 0
+  </text>
+  <text x="635" y="125" font-family="'Inter', sans-serif" font-size="10.5" fill="#94a3b8">
+    Quasi-Sliding Band |s(k)| ≤ Δ
+  </text>
+
+  <!-- Phase Trajectory: Reaching Phase & Discrete Higher-Order Sliding Steps -->
+  <!-- Trajectory points showing discrete reaching steps: x(0) -> x(1) -> x(2) -> Sliding Surface -->
+  <g fill="#f59e0b">
+    <circle cx="120" cy="110" r="5"/>
+    <text x="100" y="95" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#f59e0b">x(0) Initial State</text>
+  </g>
+
+  <!-- Smooth Reaching Trajectory Curve -->
+  <path d="M 120 110 Q 250 140 330 200 T 430 250 T 400 225" fill="none" stroke="url(#trajGrad)" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Discrete Points on the curve -->
+  <circle cx="210" cy="135" r="4" fill="#fbbf24"/>
+  <circle cx="290" cy="178" r="4" fill="#34d399"/>
+  <circle cx="360" cy="225" r="4" fill="#38bdf8"/>
+  <circle cx="415" cy="242" r="3.5" fill="#38bdf8"/>
+  <circle cx="400" cy="225" r="5" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <text x="415" y="215" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="700" fill="#ffffff">Equilibrium x=0</text>
+
+  <!-- Technical Callout Cards -->
+  <!-- Left Box: Reaching Law -->
+  <g transform="translate(60, 310)">
+    <rect x="0" y="0" width="220" height="75" rx="6" fill="#0B1B3D" stroke="#0ea5e9" stroke-width="1.2"/>
+    <text x="110" y="22" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#38bdf8">
+      Recursive Reaching Dynamics
+    </text>
+    <text x="110" y="44" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#f8fafc">
+      s(k+1) = α s(k) + β s(k-1) - K·sgn(s)
+    </text>
+    <text x="110" y="63" text-anchor="middle" font-family="'Inter', sans-serif" font-size="9.5" fill="#94a3b8">
+      Guaranteed Finite-Time Convergence
+    </text>
+  </g>
+
+  <!-- Right Box: Higher-Order Advantages -->
+  <g transform="translate(520, 310)">
+    <rect x="0" y="0" width="220" height="75" rx="6" fill="#0B1B3D" stroke="#10b981" stroke-width="1.2"/>
+    <text x="110" y="22" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11" font-weight="700" fill="#34d399">
+      Control Advancements
+    </text>
+    <text x="110" y="44" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" fill="#f8fafc">
+      &#8226; Chattering Elimination
+    </text>
+    <text x="110" y="62" text-anchor="middle" font-family="'Inter', sans-serif" font-size="10" fill="#f8fafc">
+      &#8226; High-Relative-Degree Robustness
+    </text>
+  </g>
+</svg>

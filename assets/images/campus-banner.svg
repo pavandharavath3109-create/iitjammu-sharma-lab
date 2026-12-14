@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f2b48"/>
+      <stop offset="45%" stop-color="#1e4976"/>
+      <stop offset="80%" stop-color="#427aa1"/>
+      <stop offset="100%" stop-color="#6794b5"/>
+    </linearGradient>
+    <linearGradient id="mountainFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a4d69"/>
+      <stop offset="100%" stop-color="#3c6e71"/>
+    </linearGradient>
+    <linearGradient id="mountainMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#234556"/>
+      <stop offset="100%" stop-color="#1b3644"/>
+    </linearGradient>
+    <linearGradient id="buildingGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="roofBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="solarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="overlayFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#001833" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="#001833" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#001833" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Background -->
+  <rect width="1600" height="500" fill="url(#skyGrad)"/>
+
+  <!-- Sun Glow in Himalayan horizon -->
+  <circle cx="1250" cy="180" r="140" fill="#fef08a" opacity="0.15" filter="blur(30px)"/>
+  <circle cx="1250" cy="180" r="60" fill="#ffffff" opacity="0.25"/>
+
+  <!-- Distant Himalayan Ridges (Shivalik & Pir Panjal ranges) -->
+  <path d="M0 240 Q 250 160 500 220 T 1000 190 T 1400 210 T 1600 230 L 1600 500 L 0 500 Z" fill="url(#mountainFar)" opacity="0.5"/>
+  <path d="M0 270 Q 200 200 450 250 T 900 220 T 1300 240 T 1600 255 L 1600 500 L 0 500 Z" fill="url(#mountainMid)" opacity="0.8"/>
+
+  <!-- Forested Slopes (Pine & Deodar trees around Jagti, Jammu) -->
+  <g fill="#183028" opacity="0.9">
+    <!-- Tree silhouettes along ridgeline -->
+    <polygon points="120,290 125,270 130,290"/>
+    <polygon points="127,292 132,268 137,292"/>
+    <polygon points="140,295 145,272 150,295"/>
+    <polygon points="200,300 206,275 212,300"/>
+    <polygon points="208,302 214,272 220,302"/>
+    <polygon points="400,290 407,260 414,290"/>
+    <polygon points="410,292 417,265 424,292"/>
+    <polygon points="750,285 756,260 762,285"/>
+    <polygon points="758,287 764,258 770,287"/>
+    <polygon points="1100,280 1107,255 1114,280"/>
+    <polygon points="1110,282 1117,250 1124,282"/>
+  </g>
+
+  <!-- Modern Academic Complex - IIT Jammu Jagti Campus Architecture -->
+  <!-- Main Academic Block 1 -->
+  <rect x="250" y="320" width="280" height="120" rx="4" fill="url(#buildingGrad1)"/>
+  <!-- Distinctive IIT Jammu blue hip-roof with solar panels -->
+  <polygon points="240,320 280,270 500,270 540,320" fill="url(#roofBlue)"/>
+  <polygon points="280,270 390,240 500,270" fill="#0369a1"/>
+  <!-- Solar panels on roof -->
+  <rect x="290" y="278" width="200" height="34" fill="url(#solarGrad)" opacity="0.8" rx="2"/>
+  <line x1="330" y1="278" x2="330" y2="312" stroke="#60a5fa" stroke-width="1.5"/>
+  <line x1="370" y1="278" x2="370" y2="312" stroke="#60a5fa" stroke-width="1.5"/>
+  <line x1="410" y1="278" x2="410" y2="312" stroke="#60a5fa" stroke-width="1.5"/>
+  <line x1="450" y1="278" x2="450" y2="312" stroke="#60a5fa" stroke-width="1.5"/>
+  
+  <!-- Windows Grid -->
+  <g fill="#0284c7" opacity="0.6">
+    <rect x="270" y="335" width="25" height="20" rx="2"/>
+    <rect x="305" y="335" width="25" height="20" rx="2"/>
+    <rect x="340" y="335" width="25" height="20" rx="2"/>
+    <rect x="375" y="335" width="25" height="20" rx="2"/>
+    <rect x="410" y="335" width="25" height="20" rx="2"/>
+    <rect x="445" y="335" width="25" height="20" rx="2"/>
+    <rect x="480" y="335" width="25" height="20" rx="2"/>
+
+    <rect x="270" y="370" width="25" height="20" rx="2"/>
+    <rect x="305" y="370" width="25" height="20" rx="2"/>
+    <rect x="340" y="370" width="25" height="20" rx="2"/>
+    <rect x="375" y="370" width="25" height="20" rx="2"/>
+    <rect x="410" y="370" width="25" height="20" rx="2"/>
+    <rect x="445" y="370" width="25" height="20" rx="2"/>
+    <rect x="480" y="370" width="25" height="20" rx="2"/>
+  </g>
+
+  <!-- Central Research Hub / Pushkar Building & Lecture Halls -->
+  <rect x="620" y="290" width="360" height="150" rx="4" fill="url(#buildingGrad1)"/>
+  <polygon points="605,290 655,235 945,235 995,290" fill="url(#roofBlue)"/>
+  <polygon points="655,235 800,195 945,235" fill="#0284c7"/>
+  <!-- Solar panels central -->
+  <rect x="660" y="242" width="280" height="40" fill="url(#solarGrad)" opacity="0.8" rx="2"/>
+  
+  <!-- Architectural Glazed Atrium facade -->
+  <rect x="740" y="300" width="120" height="140" fill="#0f172a" opacity="0.85" rx="3"/>
+  <g stroke="#38bdf8" stroke-width="1.5" opacity="0.7">
+    <line x1="770" y1="300" x2="770" y2="440"/>
+    <line x1="800" y1="300" x2="800" y2="440"/>
+    <line x1="830" y1="300" x2="830" y2="440"/>
+    <line x1="740" y1="335" x2="860" y2="335"/>
+    <line x1="740" y1="370" x2="860" y2="370"/>
+    <line x1="740" y1="405" x2="860" y2="405"/>
+  </g>
+
+  <!-- Wing 2 / Labs -->
+  <rect x="1050" y="315" width="300" height="125" rx="4" fill="url(#buildingGrad1)"/>
+  <polygon points="1035,315 1080,265 1315,265 1360,315" fill="url(#roofBlue)"/>
+  <rect x="1085" y="272" width="225" height="36" fill="url(#solarGrad)" opacity="0.8" rx="2"/>
+
+  <!-- Windows Right Wing -->
+  <g fill="#0284c7" opacity="0.6">
+    <rect x="1075" y="335" width="25" height="20" rx="2"/>
+    <rect x="1115" y="335" width="25" height="20" rx="2"/>
+    <rect x="1155" y="335" width="25" height="20" rx="2"/>
+    <rect x="1195" y="335" width="25" height="20" rx="2"/>
+    <rect x="1235" y="335" width="25" height="20" rx="2"/>
+    <rect x="1275" y="335" width="25" height="20" rx="2"/>
+    <rect x="1315" y="335" width="25" height="20" rx="2"/>
+    <rect x="1075" y="375" width="25" height="20" rx="2"/>
+    <rect x="1115" y="375" width="25" height="20" rx="2"/>
+    <rect x="1155" y="375" width="25" height="20" rx="2"/>
+    <rect x="1195" y="375" width="25" height="20" rx="2"/>
+    <rect x="1235" y="375" width="25" height="20" rx="2"/>
+    <rect x="1275" y="375" width="25" height="20" rx="2"/>
+    <rect x="1315" y="375" width="25" height="20" rx="2"/>
+  </g>
+
+  <!-- Elevated Transit / NH-44 Expressway Flyover -->
+  <path d="M 0 450 Q 800 420 1600 450 L 1600 500 L 0 500 Z" fill="#0f172a"/>
+  <!-- Bridge pillars -->
+  <rect x="150" y="440" width="30" height="60" fill="#334155"/>
+  <rect x="450" y="435" width="30" height="65" fill="#334155"/>
+  <rect x="750" y="430" width="30" height="70" fill="#334155"/>
+  <rect x="1050" y="435" width="30" height="65" fill="#334155"/>
+  <rect x="1350" y="440" width="30" height="60" fill="#334155"/>
+
+  <!-- Pin Marker for IIT Jammu -->
+  <g transform="translate(1320, 290)">
+    <circle cx="20" cy="20" r="14" fill="#ef4444"/>
+    <circle cx="20" cy="20" r="6" fill="#ffffff"/>
+    <path d="M 20 34 L 14 26 L 26 26 Z" fill="#ef4444"/>
+    <rect x="42" y="8" width="160" height="26" rx="4" fill="#002147" opacity="0.9"/>
+    <text x="52" y="25" fill="#ffffff" font-family="'Inter', sans-serif" font-size="12" font-weight="700" letter-spacing="1">IIT JAMMU, JAGTI</text>
+  </g>
+
+  <!-- Elegant Dark Vignette Overlay for Crisp Readability of Text Elements -->
+  <rect width="1600" height="500" fill="url(#overlayFade)"/>
+</svg>

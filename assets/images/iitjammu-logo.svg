@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 80" width="480" height="80">
+  <defs>
+    <linearGradient id="iitjBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002147"/>
+      <stop offset="100%" stop-color="#00529b"/>
+    </linearGradient>
+    <linearGradient id="sunburst" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Icon: Rising Sunburst / Radiant Geometric Starburst -->
+  <g transform="translate(10, 8)">
+    <!-- Central Ring -->
+    <circle cx="32" cy="32" r="28" fill="none" stroke="url(#sunburst)" stroke-width="2.5" stroke-dasharray="3,2"/>
+    <circle cx="32" cy="32" r="22" fill="#002147"/>
+    
+    <!-- Sunburst Radiating Rays -->
+    <path d="M 32 4 L 32 14 M 32 50 L 32 60 M 4 32 L 14 32 M 50 32 L 60 32" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 12 12 L 19 19 M 45 45 L 52 52 M 52 12 L 45 19 M 12 52 L 19 45" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 20 7 L 24 16 M 40 48 L 44 57 M 7 20 L 16 24 M 48 40 L 57 44" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 44 7 L 40 16 M 24 48 L 20 57 M 57 20 L 48 24 M 16 40 L 7 44" stroke="#7dd3fc" stroke-width="1.8" stroke-linecap="round"/>
+    
+    <!-- Central Atom / Technology Nucleus -->
+    <ellipse cx="32" cy="32" rx="12" ry="5" fill="none" stroke="#bae6fd" stroke-width="1.4" transform="rotate(30 32 32)"/>
+    <ellipse cx="32" cy="32" rx="12" ry="5" fill="none" stroke="#bae6fd" stroke-width="1.4" transform="rotate(-30 32 32)"/>
+    <circle cx="32" cy="32" r="3.5" fill="#f8fafc"/>
+  </g>
+
+  <!-- Institution Typography -->
+  <g transform="translate(85, 0)">
+    <!-- Hindi Name -->
+    <text x="0" y="27" font-family="'Noto Sans Devanagari', 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" fill="#002147" letter-spacing="0.5">
+      भारतीय प्रौद्योगिकी संस्थान जम्मू
+    </text>
+    <!-- English Name -->
+    <text x="0" y="47" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#002147" letter-spacing="0.8">
+      INDIAN INSTITUTE OF TECHNOLOGY JAMMU
+    </text>
+    <!-- Tagline / Motto -->
+    <text x="0" y="65" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#0284c7" letter-spacing="1.2">
+      DEPARTMENT OF ELECTRICAL ENGINEERING &#8226; RESEARCH GROUP
+    </text>
+  </g>
+</svg>
